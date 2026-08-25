@@ -1,0 +1,35 @@
+{
+	"nama_project": "Creative Portfolio – Vapor Pixels",
+	"deskripsi_singkat": "Website portfolio kreatif interaktif untuk menampilkan karya digital melalui visual brutalist, animasi, marquee, dan pengalaman antarmuka yang dinamis.",
+	"start_at": "2026-04-10",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"React Router",
+		"Framer Motion",
+		"Tailwind CSS",
+		"Responsive Web Design",
+		"UI/UX Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Creative Portfolio",
+		"Interactive Website",
+		"Brutalist Design",
+		"Motion Design",
+		"Frontend Development"
+	],
+	"fitur": [
+		"Hero section dengan animasi pembuka dan tombol navigasi",
+		"Navigasi anchor yang smooth ke setiap section",
+		"Galeri project dengan efek hover dan grid asimetris",
+		"Marquee skills dan client logos yang berjalan otomatis",
+		"Animasi reveal menggunakan Framer Motion",
+		"Custom cursor interaktif pada desktop",
+		"Form kontak dengan validasi dan feedback pengiriman",
+		"Tampilan responsif untuk perangkat mobile"
+	]
+}

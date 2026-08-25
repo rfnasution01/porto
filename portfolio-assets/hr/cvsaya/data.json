@@ -1,0 +1,39 @@
+{
+	"nama_project": "CVSaya",
+	"deskripsi_singkat": "Aplikasi Human Resources Information System (HRIS) untuk membantu perusahaan mengelola karyawan, payroll, timesheet, kehadiran, serta proses Core HR dalam satu platform.",
+	"start_at": "2023-01-01",
+	"end_at": "2023-04-30",
+	"skills": [
+		"React",
+		"JavaScript",
+		"Material UI",
+		"Redux Toolkit",
+		"React Router",
+		"Axios",
+		"Chart.js",
+		"REST API",
+		"Day.js"
+	],
+	"associated": "PT Raksasa Indonesia",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"HRIS",
+		"Human Resources",
+		"Employee Management",
+		"Payroll",
+		"Timesheet",
+		"Core HR"
+	],
+	"fitur": [
+		"Dashboard ringkasan informasi karyawan, kehadiran, kalender, dan proyek",
+		"Manajemen data karyawan beserta profil, pekerjaan, bank, benefit, dokumen, catatan, dan resume",
+		"Pengelolaan jadwal kerja, shift berulang, dan shift satu kali",
+		"Pemantauan kehadiran karyawan dan riwayat timesheet",
+		"Pengajuan serta pengelolaan koreksi kehadiran",
+		"Pengelolaan payroll, periode penggajian, komponen gaji, pembayaran adhoc, dan payslip",
+		"Manajemen riwayat payroll dan detail pembayaran karyawan",
+		"Fitur Core HR untuk announcement, awards, complaint, promotion, resignation, dan warning",
+		"Dashboard performa karyawan dengan visualisasi grafik dan statistik departemen",
+		"Dukungan multi-perusahaan, multi-bahasa, autentikasi, dan pembatasan akses pengguna"
+	]
+}

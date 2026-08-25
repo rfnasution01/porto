@@ -1,0 +1,38 @@
+{
+	"nama_project": "Sistem Perjalanan Dinas (SPPD) Kabupaten Labuhanbatu Selatan",
+	"deskripsi_singkat": "Aplikasi web untuk mengelola seluruh proses perjalanan dinas pemerintah daerah, mulai dari data referensi, pembuatan surat tugas dan SPPD, pengelolaan biaya, dokumentasi, hingga pelaporan.",
+	"start_at": "2025-11-06",
+	"end_at": "2026-08-12",
+	"skills": [
+		"React 19",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"TanStack Query",
+		"React Hook Form",
+		"Axios",
+		"PDFMake",
+		"SheetJS"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"Government Technology",
+		"SPPD",
+		"Perjalanan Dinas",
+		"Administrasi Pemerintahan",
+		"React",
+		"TypeScript"
+	],
+	"fitur": [
+		"Dashboard dengan ringkasan data SPPD, surat tugas, dan keuangan.",
+		"Manajemen data pegawai, satuan kerja, wilayah, hotel, maskapai, pangkat, dan jabatan.",
+		"Pembuatan dan pengelolaan surat tugas serta SPPD dengan alur penugasan pegawai.",
+		"Pengelolaan rincian biaya perjalanan dinas, sumber pembiayaan, BKU, dan PPTK.",
+		"Pembuatan laporan perjalanan dinas serta ekspor dan pencetakan dokumen PDF.",
+		"Import data referensi dan data master melalui template Excel.",
+		"Manajemen pengguna, level akses, menu, profil, dan konfigurasi satuan kerja.",
+		"Dokumentasi perjalanan dan pelaporan hasil, kendala, saran, serta tindak lanjut."
+	]
+}

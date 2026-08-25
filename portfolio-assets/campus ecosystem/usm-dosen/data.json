@@ -1,0 +1,39 @@
+{
+	"nama_project": "Portal Dosen USMI",
+	"deskripsi_singkat": "Portal Dosen USMI adalah aplikasi Sistem Informasi Akademik berbasis web untuk membantu dosen mengelola aktivitas akademik, jadwal perkuliahan, nilai mahasiswa, bimbingan akademik, KRS, kalender akademik, profil, dan informasi institusi.",
+	"start_at": "2024-01-01",
+	"end_at": "2025-12-31",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit Query",
+		"React Router",
+		"React Hook Form",
+		"Zod",
+		"Font Awesome"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"Sistem Informasi Akademik",
+		"Portal Dosen",
+		"Pendidikan Tinggi",
+		"Dashboard Akademik",
+		"USMI"
+	],
+	"fitur": [
+		"Dashboard akademik dengan statistik, jadwal, agenda, quote, dan informasi penting",
+		"Akses aplikasi Akademik dengan ikon dan informasi institusi",
+		"Manajemen jadwal perkuliahan dan jadwal minggu ini",
+		"Pengelolaan nilai mahasiswa dan komposisi nilai",
+		"Pengajuan KRS dan bimbingan akademik",
+		"Kalender akademik dan periode akademik",
+		"Profil dosen dan unggah foto profil",
+		"Informasi umum institusi, fakultas, program studi, dosen, pimpinan, dan pengumuman",
+		"Pengelolaan dokumen akademik",
+		"Ganti password dan logout pengguna",
+		"Fallback dummy data untuk kebutuhan pengembangan dan demonstrasi"
+	]
+}

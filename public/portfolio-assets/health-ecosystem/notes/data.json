@@ -1,0 +1,43 @@
+{
+	"nama_project": "NOTES - Integrated Electronic Health Record",
+	"deskripsi_singkat": "Aplikasi rekam medis elektronik terintegrasi untuk mengelola data pasien, layanan klinis, administrasi, farmasi, laboratorium, radiologi, dan layanan BPJS dalam satu platform.",
+	"start_at": "2023-08-01",
+	"end_at": "2024-03-28",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"RTK Query",
+		"React Router",
+		"React Hook Form",
+		"Zod",
+		"Material UI",
+		"Radix UI",
+		"Tiptap",
+		"PDF generation and viewing"
+	],
+	"associated": "PT Cipta Integrasi Nusantara",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"healthcare",
+		"electronic health record",
+		"rekam medis elektronik",
+		"hospital information system",
+		"BPJS",
+		"healthcare administration"
+	],
+	"fitur": [
+		"Dashboard berdasarkan peran pengguna: dokter, perawat, admisi, administrator, BPJS, rekam medis, laboratorium, radiologi, kasir, farmasi, dan gizi",
+		"Manajemen data pasien, keluarga, alamat, penjamin, bahasa, dan registrasi",
+		"Pendaftaran pasien, appointment, admisi rawat jalan, IGD, rawat inap, transfer pasien, serta pengelolaan kamar",
+		"Electronic Health Record dengan SOAP, asesmen, diagnosis, prosedur, alergi, tanda vital, triase, dan catatan keperawatan",
+		"Pengelolaan resep, transaksi farmasi, etiket obat, serta program rujuk balik",
+		"Integrasi layanan BPJS untuk SEP, surat kontrol, booking, rujukan, monitoring, pengajuan, dan klaim",
+		"Pengelolaan transaksi laboratorium dan radiologi beserta hasil pemeriksaan dan dokumen PDF",
+		"Pembuatan dan pencetakan berbagai surat medis, resume medis, surat rujukan, surat kontrol, serta surat keterangan kelahiran",
+		"Manajemen master data administrator seperti dokter, penjamin, obat, tindakan, unit pelayanan, jadwal dokter, aset, ruangan, bangsal, dan ranjang",
+		"Autentikasi pengguna dengan pembatasan akses berdasarkan peran"
+	]
+}

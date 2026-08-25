@@ -1,0 +1,47 @@
+{
+	"nama_project": "Manajemen Client Sekolah Edu360 Online",
+	"deskripsi_singkat": "Platform administrasi Edu360 Online untuk mengelola client sekolah, pengguna, akses modul, konten website, referensi wilayah, serta layanan informasi sekolah secara terintegrasi.",
+	"start_at": "2026-01-13",
+	"end_at": "2026-08-03",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"TanStack React Query",
+		"Axios",
+		"React Hook Form",
+		"Zod",
+		"Radix UI",
+		"Tiptap",
+		"Framer Motion",
+		"Recharts",
+		"React Select",
+		"dnd-kit"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"manajemen client sekolah",
+		"Edu360 Online",
+		"sistem informasi sekolah",
+		"administrasi sekolah",
+		"content management system",
+		"React TypeScript"
+	],
+	"fitur": [
+		"Login, autentikasi, profil pengguna, lupa password, dan pengelolaan akun",
+		"Dashboard administrasi serta pengelolaan modul, aset, role-level, dan hak akses",
+		"Manajemen client sekolah, informasi organisasi, akun client, dan login sebagai client",
+		"Import data sekolah menggunakan template Excel serta pengelolaan database sekolah",
+		"Pengelolaan wilayah provinsi, kabupaten atau kota, kecamatan, dan kelurahan atau desa",
+		"Manajemen referensi agama, suku, golongan darah, kepegawaian, transportasi, akreditasi, dan status aktif",
+		"Content management website untuk berita, mading, kategori, tag, template, program, dan sumber dana",
+		"Pengelolaan FAQ, pertanyaan masuk, broadcast pesan, informasi rilis, panduan, dan dokumentasi",
+		"Pengelolaan landing page, produk, fitur, harga, metode pembayaran, testimoni, dan sumber informasi",
+		"Modul sekolah untuk kurikulum, mata pelajaran, pelanggaran siswa, presensi, cuti, dan izin",
+		"Editor rich text, unggah gambar, drag and drop, validasi formulir, tabel interaktif, dan tampilan responsif",
+		"Recovery data, pencarian, filter, pagination, notifikasi, serta pencetakan dan ekspor data"
+	]
+}

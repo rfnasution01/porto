@@ -1,0 +1,40 @@
+{
+	"nama_project": "Dark Pro Reveal Portfolio",
+	"deskripsi_singkat": "Website portofolio personal bergaya dark premium untuk menampilkan profil digital architect, karya pilihan, proses kerja, keahlian teknis, testimonial, dan informasi kontak secara imersif serta responsif.",
+	"start_at": "2026-06-16",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"GSAP",
+		"ScrollTrigger",
+		"Lenis",
+		"SplitType",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Dark UI",
+		"Frontend",
+		"React",
+		"TypeScript",
+		"Animation",
+		"Responsive Web Design"
+	],
+	"fitur": [
+		"Preloader dengan animasi pembuka berbasis GSAP.",
+		"Hero section dengan identitas dan role profesional.",
+		"About section dengan narasi profil dan statistik pengalaman.",
+		"Galeri selected work dengan gambar, metadata, dan tautan eksternal.",
+		"Timeline proses kerja dari discovery hingga calibration.",
+		"Daftar keahlian teknis dalam format chip interaktif.",
+		"Testimonial klien atau rekan profesional.",
+		"Smooth scrolling menggunakan Lenis dan animasi reveal saat scroll menggunakan GSAP ScrollTrigger.",
+		"Custom cursor untuk perangkat desktop dan dukungan prefers-reduced-motion.",
+		"Section kontak dengan email dan tautan media sosial."
+	]
+}

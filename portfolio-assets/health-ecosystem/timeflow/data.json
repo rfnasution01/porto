@@ -1,0 +1,32 @@
+{
+	"nama_project": "Timeflow",
+	"deskripsi_singkat": "Aplikasi manajemen antrean rumah sakit yang menampilkan antrean secara real-time dan membantu petugas mengelola alur pasien di admisi, poli, farmasi, dan kasir.",
+	"start_at": "2023-10-21",
+	"end_at": "2024-03-21",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Redux Toolkit",
+		"React Router",
+		"Tailwind CSS",
+		"REST API",
+		"Vite"
+	],
+	"associated": "PT Cipta Integrasi Nusantara",
+	"media": ["media/1.png", "media/2.png", "media/3.png", "media/4.png"],
+	"tags": [
+		"Healthcare",
+		"Hospital Information System",
+		"Queue Management",
+		"Frontend Development"
+	],
+	"fitur": [
+		"Pemantauan antrean pasien secara real-time dengan polling data",
+		"Pengelolaan antrean admisi, poli, farmasi, dan kasir",
+		"Pemanggilan nomor antrean dengan notifikasi suara",
+		"Pemindahan pasien antar layanan seperti farmasi dan kasir",
+		"Status antrean aktif, tertunda, selesai, dan dibatalkan",
+		"Pencetakan nomor antrean dan ketersediaan kamar",
+		"Dashboard statistik antrean untuk petugas"
+	]
+}

@@ -1,0 +1,31 @@
+{
+	"nama_project": "Template Landing Page Perusahaan",
+	"deskripsi_singkat": "Platform digital desa terintegrasi untuk administrasi, pelayanan warga, website desa, arsip, presensi, aset, BUMDes, serta program prioritas desa dengan dukungan mode online dan offline.",
+	"start_at": "",
+	"end_at": "",
+	"skills": ["Next.js", "React", "Responsive Web Design"],
+	"associated": "CV Indosistem",
+	"media": ["media/2.png", "media/3.png"],
+	"tags": [
+		"Digital Desa",
+		"Sistem Informasi Desa",
+		"Administrasi Desa",
+		"Pelayanan Publik",
+		"Online Offline",
+		"Website Desa",
+		"BUMDes"
+	],
+	"fitur": [
+		"Modul Desa Digital untuk data penduduk, layanan surat, SPPD, kesehatan, dan interaksi warga",
+		"Website desa untuk profil, berita, anggaran, PPID, agenda, pengumuman, galeri, dan layanan publik",
+		"Arsip digital untuk surat masuk, surat keluar, agenda, dan penyimpanan file",
+		"Presensi online, cuti, izin, dan laporan kehadiran perangkat desa",
+		"Manajemen aset, inventaris, peminjaman, dan pemeliharaan aset desa",
+		"Manajemen BUMDes",
+		"Mode online dan offline dengan sinkronisasi otomatis",
+		"E-Materai dan tanda tangan digital terintegrasi dengan penerbitan surat",
+		"Program kesehatan dan stunting, bansos dan BLT, ketahanan pangan, serta tanggap bencana",
+		"Dashboard statistik desa dan data terintegrasi",
+		"Pendampingan implementasi, pelatihan, dan dukungan tim"
+	]
+}

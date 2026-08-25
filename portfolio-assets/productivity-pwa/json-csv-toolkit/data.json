@@ -1,0 +1,37 @@
+{
+	"nama_project": "JSON Toolkit",
+	"deskripsi_singkat": "Toolkit developer berbasis browser untuk memformat, memvalidasi, membandingkan, dan mengonversi JSON serta CSV secara lokal tanpa akun.",
+	"start_at": "2026-07-15",
+	"end_at": "2026-08-09",
+	"skills": [
+		"Next.js App Router",
+		"React 19",
+		"TypeScript",
+		"Tailwind CSS",
+		"JSON/CSV Processing",
+		"Web APIs",
+		"Progressive Web App (PWA)"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"JSON",
+		"CSV",
+		"Developer Tools",
+		"JSON Formatter",
+		"JSON Validator",
+		"TypeScript",
+		"Privacy-first",
+		"PWA"
+	],
+	"fitur": [
+		"Memformat JSON agar lebih mudah dibaca.",
+		"Minify JSON dengan menghapus spasi dan baris kosong yang tidak diperlukan.",
+		"Memvalidasi JSON dan menampilkan pesan kesalahan yang jelas.",
+		"Mengonversi JSON ke CSV dan CSV ke JSON.",
+		"Membandingkan dua nilai JSON dan menampilkan perbedaannya.",
+		"Menghasilkan interface dan type TypeScript dari JSON.",
+		"Memproses seluruh data JSON dan CSV secara lokal di browser.",
+		"Dapat diinstal sebagai PWA untuk akses cepat dan penggunaan offline setelah kunjungan pertama."
+	]
+}

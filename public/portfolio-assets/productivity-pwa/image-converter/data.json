@@ -1,0 +1,40 @@
+{
+	"nama_project": "PixConvertly Image Converter",
+	"deskripsi_singkat": "Aplikasi konverter gambar online yang memproses file secara lokal di browser tanpa mengunggahnya ke server.",
+	"start_at": "2026-07-08",
+	"end_at": "2026-08-05",
+	"skills": [
+		"Next.js 16",
+		"React 19",
+		"TypeScript",
+		"Tailwind CSS",
+		"Canvas API",
+		"JSZip",
+		"heic2any",
+		"Progressive Web App (PWA)"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"Image Converter",
+		"JPG",
+		"PNG",
+		"WebP",
+		"AVIF",
+		"HEIC/HEIF",
+		"Privacy",
+		"Batch Processing",
+		"PWA"
+	],
+	"fitur": [
+		"Konversi gambar JPG, PNG, WebP, dan HEIC/HEIF.",
+		"Ekspor ke JPG, PNG, WebP, atau AVIF jika didukung browser.",
+		"Upload banyak file sekaligus dengan drag and drop.",
+		"Pengaturan kualitas kompresi dan resize gambar.",
+		"Perbandingan ukuran file sebelum dan sesudah konversi.",
+		"Download satu file atau seluruh hasil sebagai ZIP.",
+		"Pemrosesan lokal di browser untuk menjaga privasi file pengguna.",
+		"Installable PWA dengan dukungan offline setelah kunjungan pertama.",
+		"Onboarding tour untuk membantu pengguna baru."
+	]
+}

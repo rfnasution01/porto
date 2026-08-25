@@ -1,0 +1,40 @@
+{
+	"nama_project": "Admin PPDB Kabupaten Batu Bara",
+	"deskripsi_singkat": "Aplikasi administrasi Penerimaan Peserta Didik Baru (PPDB) Kabupaten Batu Bara untuk mengelola pendaftar, verifikasi berkas, daya tampung, hasil seleksi, dan daftar ulang.",
+	"start_at": "2025-06-02",
+	"end_at": "2025-06-17",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"RTK Query",
+		"React Router",
+		"React Hook Form",
+		"Zod",
+		"PDF dan Excel export"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"PPDB",
+		"administrasi sekolah",
+		"verifikasi pendaftar",
+		"dashboard",
+		"pendidikan",
+		"Kabupaten Batu Bara"
+	],
+	"fitur": [
+		"Dashboard statistik pendaftar, verifikasi, tiket, dan daya tampung",
+		"Manajemen profil sekolah dan daya tampung",
+		"Pengelolaan serta pencarian data pendaftar",
+		"Verifikasi biodata, pilihan sekolah, dokumen, dan prestasi siswa",
+		"Pengelolaan hasil PPDB dan pengumuman",
+		"Daftar ulang peserta didik",
+		"Manajemen data operator dan perubahan password",
+		"Sistem pertanyaan atau tiket antara siswa dan sekolah",
+		"Cetak dan ekspor bukti pendaftaran, hasil, serta data verifikasi",
+		"Pemulihan password dengan kode verifikasi"
+	]
+}

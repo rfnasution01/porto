@@ -1,0 +1,36 @@
+{
+	"nama_project": "Arkana",
+	"deskripsi_singkat": "dApp Web3 untuk menghubungkan wallet dan menampilkan koleksi NFT pengguna.",
+	"start_at": "2025-09-20",
+	"end_at": "2025-09-25",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Wagmi",
+		"RainbowKit",
+		"Alchemy SDK",
+		"React Router"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Web3",
+		"NFT",
+		"Blockchain",
+		"dApp",
+		"Crypto Wallet",
+		"Digital Collectibles"
+	],
+	"fitur": [
+		"Menghubungkan wallet crypto dengan RainbowKit",
+		"Menampilkan profil dan alamat wallet pengguna",
+		"Menampilkan NFT yang dibuat dan dimiliki",
+		"Menampilkan koleksi NFT pengguna",
+		"Mengambil data NFT melalui Alchemy SDK",
+		"Menyalin alamat wallet ke clipboard",
+		"Navigasi responsif dengan menu mobile",
+		"Halaman marketplace dan rankings"
+	]
+}

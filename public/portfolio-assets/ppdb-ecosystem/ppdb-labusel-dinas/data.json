@@ -1,0 +1,43 @@
+{
+	"nama_project": "Portal Dinas SPMB Kabupaten Labuhanbatu Selatan",
+	"deskripsi_singkat": "Portal administrasi Seleksi Penerimaan Murid Baru (SPMB) untuk Dinas Pendidikan Kabupaten Labuhanbatu Selatan yang membantu mengelola pendaftaran, verifikasi, seleksi, pelaporan, dan pengumuman hasil secara terintegrasi dan transparan.",
+	"start_at": "2025-06-05",
+	"end_at": "2025-06-19",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"RTK Query",
+		"React Router",
+		"React Hook Form",
+		"Zod",
+		"Chart.js",
+		"PDF generation",
+		"Tiptap"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"SPMB Online",
+		"Penerimaan Murid Baru",
+		"Dinas Pendidikan",
+		"Sistem Informasi Pendidikan",
+		"Kabupaten Labuhanbatu Selatan",
+		"Web Application"
+	],
+	"fitur": [
+		"Dashboard statistik daya tampung, gelombang, pendaftar, dan proses verifikasi",
+		"Manajemen dan pencarian data pendaftar",
+		"Verifikasi data siswa, sekolah, dan dinas secara bertahap",
+		"Detail biodata, data asal sekolah, orang tua, dokumen, dan pilihan sekolah",
+		"Pengelolaan aturan serta jalur penerimaan SPMB",
+		"Pemantauan dan pengelolaan data murid yang lulus",
+		"Laporan pendaftar dan hasil verifikasi dengan filter serta pagination",
+		"Pencetakan bukti pendaftaran dan dokumen verifikasi dalam format PDF",
+		"Layanan open ticket untuk pertanyaan dan bantuan pengguna",
+		"Autentikasi, pemulihan kata sandi, dan pengelolaan sesi pengguna",
+		"Tampilan responsif untuk desktop dan perangkat mobile"
+	]
+}

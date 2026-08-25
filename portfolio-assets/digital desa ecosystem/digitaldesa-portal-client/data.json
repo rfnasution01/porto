@@ -1,0 +1,46 @@
+{
+	"nama_project": "Portal Admin Digital Desa",
+	"deskripsi_singkat": "Platform administrasi dan pelayanan publik digital untuk membantu pemerintah desa mengelola data kependudukan, layanan surat, arsip, keuangan, kegiatan, serta informasi desa dalam satu aplikasi.",
+	"start_at": "2024-09-05",
+	"end_at": "2026-06-19",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"React Router",
+		"React Hook Form",
+		"Chart.js",
+		"Leaflet",
+		"PDF generation"
+	],
+	"associated": "Sentra Web Media",
+	"media": [
+		"/media/1.png",
+		"/media/2.png",
+		"/media/3.png",
+		"/media/4.png",
+		"/media/5.png",
+		"/media/6.png"
+	],
+	"tags": [
+		"administrasi desa",
+		"pelayanan publik",
+		"sistem informasi desa",
+		"kependudukan",
+		"manajemen arsip",
+		"website desa"
+	],
+	"fitur": [
+		"Dashboard dan ringkasan data desa",
+		"Manajemen data warga, kartu keluarga, dan pegawai",
+		"Pelayanan publik dan pembuatan berbagai surat desa",
+		"Manajemen acara, kegiatan, buku tamu, dan daftar hadir",
+		"Perjalanan dinas, SP, serta e-kwitansi",
+		"Manajemen arsip, surat masuk, surat keluar, dan penyimpanan file",
+		"Laporan dan visualisasi statistik desa",
+		"Website desa, berita, pengumuman, agenda, dan profil desa",
+		"Manajemen BUMDes, aset, presensi, dan layanan kesehatan"
+	]
+}

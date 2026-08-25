@@ -1,0 +1,32 @@
+{
+	"nama_project": "Scroll Hijacking Portfolio",
+	"deskripsi_singkat": "Website portofolio interaktif dengan navigasi scroll hijacking, transisi antar-section, dan fallback scroll native untuk perangkat mobile serta pengguna yang mengaktifkan reduced motion.",
+	"start_at": "2026-06-13",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"CSS",
+		"Responsive Design",
+		"Web Animation"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Frontend",
+		"React",
+		"Scroll Hijacking",
+		"Interactive Website"
+	],
+	"fitur": [
+		"Navigasi scroll hijacking dengan dukungan mouse wheel, keyboard, dan touch swipe",
+		"Navigasi section melalui navbar dan progress dots",
+		"Transisi serta animasi visual antar-section",
+		"Fallback native scrolling pada mobile dan prefers-reduced-motion",
+		"Preloader dan halaman contact dengan tautan email",
+		"Layout responsif untuk desktop, tablet, dan mobile"
+	]
+}

@@ -1,0 +1,42 @@
+{
+	"nama_project": "Sistem Perhitungan Pajak Labuhanbatu Selatan",
+	"deskripsi_singkat": "Aplikasi web untuk mengelola data kepegawaian, penggajian, perhitungan PPh 21, TPP, serta pelaporan pajak di lingkungan Pemerintah Kabupaten Labuhanbatu Selatan.",
+	"start_at": "2025-11-03",
+	"end_at": "2025-11-15",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"Axios",
+		"TanStack React Query",
+		"React Hook Form",
+		"Zod",
+		"ExcelJS/XLSX",
+		"PDFMake"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"Pajak",
+		"PPh 21",
+		"Penggajian",
+		"Kepegawaian",
+		"Pemerintahan",
+		"Dashboard",
+		"Web Application"
+	],
+	"fitur": [
+		"Autentikasi dan pengelolaan profil pengguna",
+		"Dashboard ringkasan gaji, pajak, pegawai, dan TER",
+		"Manajemen satuan kerja, pegawai, pejabat satker, bank, dan jenis gaji",
+		"Manajemen tarif PTKP, PPh 21, serta TER bulanan",
+		"Import data pegawai, satuan kerja, gaji, dan TPP melalui Excel",
+		"Perhitungan dan pemantauan pajak penghasilan PPh 21",
+		"Pengelolaan pembayaran gaji dan TPP beserta detailnya",
+		"Laporan perhitungan pajak, SPT, dan tanda terima TPP",
+		"Ekspor laporan ke Excel dan PDF",
+		"Pengaturan menu, level akses, konfigurasi akses, dan pengguna"
+	]
+}

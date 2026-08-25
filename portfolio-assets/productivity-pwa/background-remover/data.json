@@ -1,0 +1,40 @@
+{
+	"nama_project": "BgVanish",
+	"deskripsi_singkat": "Aplikasi penghapus background gambar berbasis AI yang memproses foto secara lokal di browser dan mengekspor PNG transparan atau dengan background warna solid.",
+	"start_at": "2026-07-14",
+	"end_at": "2026-08-09",
+	"skills": [
+		"Next.js App Router",
+		"React",
+		"TypeScript",
+		"Tailwind CSS",
+		"Transformers.js",
+		"ONNX Runtime Web",
+		"WebAssembly",
+		"WebGPU",
+		"Canvas API",
+		"Progressive Web App (PWA)"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"Image",
+		"Background Remover",
+		"AI",
+		"Privacy",
+		"Transparent PNG",
+		"Image Editor",
+		"PWA"
+	],
+	"fitur": [
+		"Menghapus background JPG, JPEG, PNG, dan WebP dengan AI",
+		"Pemrosesan gambar lokal di browser tanpa upload ke server",
+		"Preview before-and-after untuk membandingkan hasil",
+		"Output PNG transparan atau dengan background warna solid",
+		"Pilihan bayangan produk",
+		"Resize output dengan beberapa mode ukuran",
+		"Batch processing secara berurutan hingga lima gambar",
+		"Download hasil sebagai PNG",
+		"Dukungan WebAssembly/WebGPU dan instalasi PWA"
+	]
+}

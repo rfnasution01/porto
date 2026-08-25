@@ -1,0 +1,26 @@
+{
+	"nama_project": "Template Landing Page Desa",
+	"deskripsi_singkat": "Website resmi Desa Tanjung Sawit, Kecamatan Tapung, Kabupaten Kampar, sebagai sarana informasi dan pelayanan publik yang transparan, maju, dan sejahtera.",
+	"start_at": "",
+	"end_at": "",
+	"skills": ["Next.js", "React", "TypeScript", "Tailwind CSS"],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"Website Desa",
+		"Digital Desa",
+		"Pelayanan Publik",
+		"Informasi Desa",
+		"Sistem Informasi Desa"
+	],
+	"fitur": [
+		"Profil Desa",
+		"Infografis penduduk, APB Desa, stunting, bansos, IDM, dan SDGs",
+		"Listing BUMDes, wisata, potensi, fasilitas umum, dan galeri",
+		"Berita desa, pengumuman, agenda, dan regulasi",
+		"Layanan PPID dan laporan desa",
+		"Peta desa",
+		"Formulir pengiriman aduan atau saran warga",
+		"Mode tampilan terang dan gelap"
+	]
+}

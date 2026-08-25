@@ -1,0 +1,46 @@
+{
+	"nama_project": "TextLens",
+	"deskripsi_singkat": "Aplikasi OCR berbasis browser untuk mengekstrak teks dari gambar secara lokal menggunakan Tesseract.js tanpa mengunggah file ke server.",
+	"start_at": "2026-07-14",
+	"end_at": "2026-08-09",
+	"skills": [
+		"Next.js App Router",
+		"React",
+		"TypeScript",
+		"Tailwind CSS",
+		"Tesseract.js",
+		"Web Worker",
+		"Canvas API",
+		"react-easy-crop",
+		"PDFMake",
+		"Progressive Web App (PWA)",
+		"Vitest"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"OCR",
+		"Image to Text",
+		"Document Scanner",
+		"Tesseract.js",
+		"Privacy",
+		"Batch Processing",
+		"PDF Export",
+		"PWA",
+		"Offline"
+	],
+	"fitur": [
+		"Mengubah gambar JPG, PNG, WebP, BMP, dan TIFF menjadi teks yang dapat diedit.",
+		"Pemrosesan OCR dilakukan secara lokal di browser tanpa mengunggah gambar ke server.",
+		"Mendukung OCR bahasa Inggris, Indonesia, dan gabungan Inggris-Indonesia.",
+		"Upload hingga 10 gambar melalui file picker atau drag and drop.",
+		"Batch OCR dengan progress per gambar dan progress keseluruhan.",
+		"Crop, rotate, grayscale, brightness, contrast, dan sharpening untuk meningkatkan hasil OCR.",
+		"Membatalkan proses OCR yang sedang berjalan dan membersihkan hasil ekstraksi.",
+		"Menyalin hasil teks, mengunduh TXT, dan mengekspor hasil ke PDF.",
+		"Menampilkan statistik jumlah kata, karakter, baris, dan confidence OCR.",
+		"Menyimpan riwayat OCR terbaru beserta teks dan metadata ringan di perangkat pengguna.",
+		"Installable PWA dengan app shell yang dapat digunakan kembali secara offline setelah di-cache.",
+		"Dilengkapi privacy policy, SEO metadata, structured data, sitemap, dan robots metadata."
+	]
+}

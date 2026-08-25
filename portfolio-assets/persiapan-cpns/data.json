@@ -1,0 +1,37 @@
+{
+	"nama_project": "Persiapan CPNS",
+	"deskripsi_singkat": "Platform belajar dan simulasi CAT CPNS & PPPK dengan bank soal TWK, TIU, TKP, materi pembelajaran, pembahasan, analisis skor, serta sistem paket belajar dan pembayaran.",
+	"start_at": "2026-02-08",
+	"end_at": "2026-04-11",
+	"skills": [
+		"Next.js",
+		"React",
+		"TypeScript",
+		"Tailwind CSS",
+		"REST API Integration",
+		"Authentication",
+		"Payment Gateway Integration",
+		"Responsive Web Design"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"CPNS",
+		"PPPK",
+		"Simulasi CAT",
+		"E-learning",
+		"Education Technology",
+		"Web Application"
+	],
+	"fitur": [
+		"Simulasi CAT CPNS dan PPPK dengan timer serta penilaian otomatis",
+		"Bank soal TWK, TIU, TKP dan kompetensi PPPK lengkap dengan pembahasan",
+		"Materi belajar dan latihan soal berdasarkan kategori seleksi",
+		"Analisis skor dan perbandingan dengan passing grade",
+		"Paket belajar gratis dan premium dengan proses pembelian serta pembayaran online",
+		"Dashboard pengguna dengan riwayat belajar, berita, materi, dan tryout",
+		"Artikel berita CPNS serta halaman strategi lulus",
+		"Autentikasi pengguna, profil, FAQ, dan dukungan tema gelap/terang",
+		"Tampilan responsif untuk desktop, tablet, dan smartphone"
+	]
+}

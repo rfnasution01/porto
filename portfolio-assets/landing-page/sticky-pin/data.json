@@ -1,0 +1,36 @@
+{
+	"nama_project": "Sticky Pin Section Portfolio",
+	"deskripsi_singkat": "Website portofolio interaktif dengan section sticky pin berbasis scroll untuk menyajikan profil, proyek, studi kasus, keahlian, dan informasi kontak secara imersif.",
+	"start_at": "2026-06-13",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"GSAP",
+		"ScrollTrigger",
+		"ScrollToPlugin",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Frontend",
+		"React",
+		"Sticky Section",
+		"Scroll Animation",
+		"Interactive UI"
+	],
+	"fitur": [
+		"Hero section dengan profil dan call-to-action untuk menjelajahi portofolio",
+		"Section sticky pin dengan perpindahan konten berdasarkan progres scroll",
+		"Navigasi progress bar dan dots untuk berpindah antar-step",
+		"Studi kasus interaktif dengan problem, riset, proses desain, hasil akhir, dan metrik dampak",
+		"Galeri proyek pilihan dan daftar kompetensi inti",
+		"Dukungan navigasi keyboard menggunakan tombol panah",
+		"Layout responsif dengan fallback tampilan vertikal pada perangkat mobile",
+		"Section kontak dengan tautan email"
+	]
+}

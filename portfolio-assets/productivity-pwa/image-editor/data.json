@@ -1,0 +1,43 @@
+{
+	"nama_project": "Fylora",
+	"deskripsi_singkat": "Toolbox PWA privacy-first untuk mengonversi, mengompres, mengedit, dan mengelola file langsung di browser tanpa upload ke server.",
+	"start_at": "2026-07-15",
+	"end_at": "2026-08-09",
+	"skills": [
+		"Next.js App Router",
+		"React",
+		"TypeScript",
+		"Tailwind CSS",
+		"pdf-lib",
+		"pdfmake",
+		"Canvas API",
+		"Web Crypto API",
+		"JSZip",
+		"QRCode",
+		"React Hook Form",
+		"Progressive Web App (PWA)"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"File Tools",
+		"Privacy-first",
+		"Image Tools",
+		"PDF",
+		"QR Code",
+		"Developer Tools",
+		"PWA",
+		"Offline"
+	],
+	"fitur": [
+		"Konversi, kompresi, resize, dan crop gambar secara lokal.",
+		"Mengubah JPG menjadi PDF serta merge, split, dan organize PDF.",
+		"Membuat QR code untuk link, teks, Wi-Fi, email, telepon, dan kontak.",
+		"Menghasilkan password aman dan memformat atau memvalidasi JSON.",
+		"Membuat hash file dengan SHA-256, SHA-384, dan SHA-512.",
+		"Menghapus metadata dari gambar dan PDF serta mengoptimalkan SVG.",
+		"Drag and drop, batch processing, preview, validasi file, dan download hasil.",
+		"Installable PWA dengan dukungan offline setelah kunjungan pertama.",
+		"Pemrosesan file tanpa akun, upload, watermark, atau penyimpanan cloud."
+	]
+}

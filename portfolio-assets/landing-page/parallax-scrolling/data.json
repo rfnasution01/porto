@@ -1,0 +1,37 @@
+{
+	"nama_project": "Cinematic Portfolio Landing Page",
+	"deskripsi_singkat": "Website portfolio sinematik untuk Alexa Kane, seorang Director of Photography dan Visual Architect, dengan storytelling visual, transisi halus, serta showcase karya yang imersif.",
+	"start_at": "2026-06-13",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"GSAP",
+		"ScrollTrigger",
+		"Lenis",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"portfolio",
+		"cinematic",
+		"creative portfolio",
+		"landing page",
+		"animation",
+		"frontend"
+	],
+	"fitur": [
+		"Hero section dengan visual sinematik dan identitas personal",
+		"Intro storytelling dengan animasi reveal berbasis scroll",
+		"About section interaktif dengan panel dan pergantian visual",
+		"Showcase project horizontal dengan scroll progress indicator",
+		"Production process section dengan efek parallax",
+		"Testimonial section menggunakan video background",
+		"Contact call-to-action dengan tautan email dan sosial media",
+		"Smooth scrolling menggunakan Lenis dan animasi GSAP",
+		"Dukungan responsive layout dan prefers-reduced-motion"
+	]
+}

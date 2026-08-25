@@ -1,0 +1,35 @@
+{
+	"nama_project": "Vidara MP3",
+	"deskripsi_singkat": "Aplikasi konversi video dan audio berbasis browser yang memproses file secara lokal menggunakan ffmpeg.wasm tanpa mengunggahnya ke server.",
+	"start_at": "2026-07-14",
+	"end_at": "2026-08-09",
+	"skills": [
+		"Next.js",
+		"React",
+		"TypeScript",
+		"Tailwind CSS",
+		"ffmpeg.wasm",
+		"PWA",
+		"WebAssembly"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png", "media/3.png", "media/4.png"],
+	"tags": [
+		"Video Converter",
+		"Audio Converter",
+		"Media Tools",
+		"Privacy",
+		"Local Processing",
+		"PWA",
+		"Offline"
+	],
+	"fitur": [
+		"Konversi MP4 atau WebM ke MP3",
+		"Konversi MOV ke MP4",
+		"Kompresi dan trimming video",
+		"Ekstraksi audio serta konversi WAV, MP3, OGG, M4A, AAC, dan FLAC",
+		"Antrean konversi berurutan dengan retry dan pembatalan",
+		"Riwayat konversi dan preferensi yang disimpan secara lokal",
+		"PWA dengan dukungan offline setelah app shell dan engine FFmpeg tersimpan"
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"nama_project": "Keynote",
+	"deskripsi_singkat": "Aplikasi kiosk pendaftaran dan pengambilan nomor antrian pasien untuk Rumah Sakit Sapta Medika.",
+	"start_at": "2023-10-20",
+	"end_at": "2024-03-25",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"React Router",
+		"REST API",
+		"QZ Tray"
+	],
+	"associated": "PT Cipta Integrasi Nusantara",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"Healthcare",
+		"Hospital",
+		"Patient Registration",
+		"Queue Management",
+		"Kiosk"
+	],
+	"fitur": [
+		"Pendaftaran pasien baru dan pasien lama",
+		"Pemilihan penjamin umum, BPJS, atau asuransi",
+		"Validasi nomor kartu BPJS, nomor rujukan, dan nomor kontrol",
+		"Pemilihan dokter dan poli",
+		"Pengambilan serta pencetakan nomor antrian",
+		"Keyboard virtual untuk perangkat kiosk",
+		"Pengembalian otomatis ke menu utama setelah proses selesai"
+	]
+}

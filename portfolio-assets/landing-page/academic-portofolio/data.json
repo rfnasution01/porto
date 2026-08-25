@@ -1,0 +1,34 @@
+{
+	"nama_project": "Academic Portfolio",
+	"deskripsi_singkat": "Website portofolio akademik responsif untuk menampilkan profil peneliti, minat riset, publikasi, pendidikan, pengalaman mengajar, proyek penelitian, dan informasi kontak secara profesional.",
+	"start_at": "2026-04-10",
+	"end_at": "2026-06-14",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"Framer Motion",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Academic Portfolio",
+		"Research",
+		"React",
+		"TypeScript",
+		"Web Development"
+	],
+	"fitur": [
+		"Hero section dengan profil, foto, pernyataan riset, CV, Google Scholar, dan email.",
+		"Daftar minat penelitian dengan tampilan kartu informatif.",
+		"Daftar publikasi dengan pencarian, filter berdasarkan jenis publikasi, tautan PDF/DOI, dan sitasi APA, MLA, serta BibTeX.",
+		"Timeline pendidikan lengkap dengan institusi dan detail akademik.",
+		"Bagian pengalaman mengajar dan presentasi konferensi.",
+		"Kartu proyek penelitian yang memuat pendanaan, durasi, status, dan capaian.",
+		"Formulir kontak yang membuka email client untuk mengirim inquiry akademik.",
+		"Animasi transisi dan layout responsif untuk desktop maupun perangkat mobile."
+	]
+}

@@ -1,0 +1,36 @@
+{
+	"nama_project": "Superadmin Ekosistem Digital Desa",
+	"deskripsi_singkat": "Platform web superadmin untuk mengelola ekosistem Digital Desa, mulai dari client, wilayah, modul, layanan administrasi desa, website desa, hingga tanda tangan elektronik secara terpusat.",
+	"start_at": "2025-01-14",
+	"end_at": "2026-08-20",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"React Router",
+		"React Hook Form",
+		"Chart.js",
+		"Leaflet"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"Admin Dashboard",
+		"Superadmin",
+		"Digital Desa",
+		"Government Technology",
+		"Public Service"
+	],
+	"fitur": [
+		"Dashboard statistik dan monitoring layanan",
+		"Manajemen client, pengguna, role, dan akses modul",
+		"Manajemen wilayah provinsi, kabupaten, kecamatan, dan desa",
+		"Pengelolaan data administrasi dan referensi Digital Desa",
+		"Manajemen website desa: berita, agenda, FAQ, slider, dan testimoni",
+		"Pengelolaan pelatihan dan dokumentasi modul",
+		"Integrasi tanda tangan elektronik dan paket kuota TTE",
+		"Visualisasi data menggunakan grafik dan peta"
+	]
+}

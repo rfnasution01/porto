@@ -1,0 +1,41 @@
+{
+	"nama_project": "PPDB Online Kabupaten Labuhanbatu Selatan",
+	"deskripsi_singkat": "Aplikasi penerimaan peserta didik baru berbasis web untuk Kabupaten Labuhanbatu Selatan yang memudahkan calon peserta didik melakukan pendaftaran, melengkapi data, memilih jalur masuk, serta memantau proses seleksi dan pengumuman secara online.",
+	"start_at": "2025-05-30",
+	"end_at": "2025-06-10",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"RTK Query",
+		"React Router",
+		"React Hook Form",
+		"Zod",
+		"Leaflet",
+		"PDF generation"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"PPDB Online",
+		"Penerimaan Peserta Didik Baru",
+		"Pendidikan",
+		"Sistem Informasi",
+		"Kabupaten Labuhanbatu Selatan",
+		"Web Application"
+	],
+	"fitur": [
+		"Pendaftaran akun dan autentikasi calon peserta didik",
+		"Pengisian serta pengelolaan biodata, data orang tua, sekolah, prestasi, rapor, dan dokumen",
+		"Pendaftaran berdasarkan jalur masuk seperti zonasi, afirmasi, prestasi, dan mutasi",
+		"Informasi alur, aturan, jadwal, dan daya tampung PPDB",
+		"Peta lokasi sekolah dan informasi sekolah tujuan",
+		"Pemantauan status pendaftaran dan proses seleksi",
+		"Pengumuman hasil seleksi serta pencetakan bukti atau dokumen pendaftaran",
+		"Dashboard statistik dan daftar pendaftar untuk pengelolaan PPDB",
+		"Layanan pesan dan tiket bantuan",
+		"Tampilan responsif untuk akses melalui desktop maupun perangkat mobile"
+	]
+}

@@ -1,0 +1,26 @@
+{
+	"nama_project": "Portfolio Landing Page",
+	"deskripsi_singkat": "Website portofolio personal yang menampilkan profil, keahlian, proyek, pengalaman, dan informasi kontak secara responsif.",
+	"start_at": "2026-06-14",
+	"end_at": "2026-06-15",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Responsive Web Design",
+		"UI/UX"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": ["Portfolio", "Frontend", "React", "TypeScript", "Responsive"],
+	"fitur": [
+		"Hero section dengan profil dan tombol download CV",
+		"Section About Me dan statistik proyek",
+		"Daftar skills dengan indikator progres",
+		"Galeri proyek dengan teknologi dan tautan case study",
+		"Timeline pengalaman kerja dan akademik",
+		"Form kontak melalui email serta tautan WhatsApp dan LinkedIn",
+		"Navigasi responsif untuk perangkat mobile"
+	]
+}

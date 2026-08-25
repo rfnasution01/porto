@@ -1,0 +1,32 @@
+{
+	"nama_project": "The Bento Editorial",
+	"deskripsi_singkat": "Website portofolio editorial bergaya bento yang memadukan tipografi, tata letak modular, dan pengalaman membaca digital untuk menampilkan karya, esai, serta profil kreatif.",
+	"start_at": "2026-06-12",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Responsive Web Design",
+		"UI/UX Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Editorial Design",
+		"Bento Grid",
+		"React",
+		"TypeScript",
+		"Frontend"
+	],
+	"fitur": [
+		"Landing page portofolio dengan layout bento yang responsif",
+		"Mode terang dan gelap",
+		"Section esai, studi kasus, catatan, dan image essay",
+		"Formulir berlangganan newsletter dengan konfirmasi email",
+		"Navigasi anchor dan tombol kembali ke masthead",
+		"Tautan kontak serta integrasi media sosial"
+	]
+}

@@ -1,0 +1,42 @@
+{
+	"nama_project": "Portal Mahasiswa USM",
+	"deskripsi_singkat": "Portal layanan mahasiswa Universitas Semarang untuk mengakses pengisian data, layanan akademik, profil mahasiswa, pengumuman, jadwal, hasil studi, dan ujian berbasis komputer (CBT). Aplikasi dilengkapi dashboard informatif, data dummy, serta dukungan akses tanpa autentikasi token untuk kebutuhan demo.",
+	"start_at": "2024-08-01",
+	"end_at": "2025-02-28",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"RTK Query",
+		"React Router",
+		"React Hook Form",
+		"Zod",
+		"Lucide React"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"portal mahasiswa",
+		"sistem informasi akademik",
+		"pendidikan",
+		"dashboard",
+		"web application",
+		"dummy data"
+	],
+	"fitur": [
+		"Dashboard mahasiswa dengan banner, statistik akademik, agenda, aktivitas, dan pengumuman",
+		"Menu aplikasi terintegrasi: Pengisian Data, Akademik, dan CBT",
+		"Profil mahasiswa lengkap dengan identitas, domisili, orang tua, pendidikan, pekerjaan, media sosial, dan dokumen",
+		"Pengisian serta pembaruan data mahasiswa dan dokumen pendukung",
+		"Informasi umum institusi, fakultas, program studi, dosen, pimpinan, panduan, dan kurikulum",
+		"Pengumuman akademik beserta halaman detail",
+		"Kalender akademik dan jadwal layanan perkuliahan",
+		"Kartu Hasil Studi, rekap presensi, kuisioner, dan KRS",
+		"Ujian berbasis komputer dengan input token ujian",
+		"Responsive layout untuk desktop dan perangkat mobile",
+		"Fallback data dummy untuk kebutuhan demonstrasi ketika API tidak tersedia",
+		"Integrasi REST API dengan authorization token opsional"
+	]
+}

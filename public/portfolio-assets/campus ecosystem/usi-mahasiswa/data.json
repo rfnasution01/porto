@@ -1,0 +1,35 @@
+{
+	"nama_project": "Portal Mahasiswa USI",
+	"deskripsi_singkat": "Portal akademik Universitas Simalungun (USI) untuk membantu mahasiswa mengakses informasi akademik, mengelola data diri, menyusun rencana studi, melihat hasil studi, dan mengikuti ujian berbasis komputer.",
+	"start_at": "2024-08-01",
+	"end_at": "2025-04-08",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Redux Toolkit",
+		"React Router",
+		"Tailwind CSS"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"Portal Akademik",
+		"Sistem Informasi Mahasiswa",
+		"Universitas Simalungun",
+		"React",
+		"TypeScript"
+	],
+	"fitur": [
+		"Login dan validasi akun mahasiswa",
+		"Dashboard akademik dan notifikasi",
+		"Pengelolaan profil, biodata, domisili, orang tua, pendidikan, pekerjaan, media sosial, dan dokumen",
+		"Informasi institusi, fakultas, program studi, dosen, pimpinan, pengumuman, kurikulum, dan panduan",
+		"Kalender akademik",
+		"Pengisian Kartu Rencana Studi (KRS) dan bimbingan akademik",
+		"Kartu Hasil Studi (KHS), riwayat nilai, dan rekap presensi",
+		"Kuesioner evaluasi perkuliahan",
+		"Computer Based Test (CBT) dan ujian online",
+		"Pencetakan KRS dan KHS"
+	]
+}

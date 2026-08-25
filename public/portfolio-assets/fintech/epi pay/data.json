@@ -1,0 +1,42 @@
+{
+	"nama_project": "PPOB Web Admin",
+	"deskripsi_singkat": "Aplikasi web administrasi dan operasional PPOB untuk mengelola loket, produk, transaksi, saldo, laporan, komisi, serta integrasi layanan pendukung.",
+	"start_at": "2022-12-16",
+	"end_at": "2023-02-09",
+	"skills": [
+		"PHP",
+		"CodeIgniter",
+		"MySQL",
+		"JavaScript",
+		"HTML/CSS",
+		"REST API",
+		"Google Cloud Storage",
+		"RabbitMQ",
+		"PhpSpreadsheet",
+		"Dompdf"
+	],
+	"associated": "PT Interprima Nusantara Mandiri",
+	"media": ["media/1.png"],
+	"tags": [
+		"PPOB",
+		"web admin",
+		"payment operations",
+		"financial reporting",
+		"RBAC",
+		"digital services"
+	],
+	"fitur": [
+		"Dashboard admin",
+		"Manajemen admin, role, permission, dan RBAC",
+		"Manajemen loket dan verifikasi KYC",
+		"Manajemen produk, vendor, jenis produk, harga, biaya admin, dan komisi",
+		"Pengelolaan transaksi PPOB dan status transaksi berhasil atau gagal",
+		"Manajemen saldo, transfer saldo, penyesuaian saldo, dan histori mutasi",
+		"Laporan transaksi, saldo, komisi, rekonsiliasi, serta ekspor Excel dan PDF",
+		"Impor data transaksi kolektif dan mutasi bank dari CSV",
+		"Manajemen affiliate dan profit sharing",
+		"Manajemen pinjaman dan DBS",
+		"Integrasi notifikasi cloud messaging",
+		"Manajemen server MikroTik, paket Wi-Fi, dan pengguna Wi-Fi sharing"
+	]
+}

@@ -1,0 +1,34 @@
+{
+	"nama_project": "Bento Grid Portfolio",
+	"deskripsi_singkat": "Website portofolio personal dengan layout bento grid yang modern, responsif, dan interaktif untuk menampilkan profil, keahlian, proyek pilihan, serta informasi kontak.",
+	"start_at": "2026-05-07",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"React Icons",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Bento Grid",
+		"Frontend",
+		"React",
+		"TypeScript",
+		"Tailwind CSS"
+	],
+	"fitur": [
+		"Hero section dengan profil dan call-to-action",
+		"Ringkasan tentang diri, lokasi, dan status ketersediaan",
+		"Tampilan statistik dan daftar keahlian dengan ikon teknologi",
+		"Galeri proyek pilihan dengan tautan ke case study",
+		"Tautan media sosial dan email",
+		"Layout bento grid responsif untuk desktop dan mobile",
+		"Animasi hover, efek glassmorphism, dan aksen visual interaktif"
+	]
+}

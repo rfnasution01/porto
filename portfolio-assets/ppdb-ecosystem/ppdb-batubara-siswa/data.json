@@ -1,0 +1,43 @@
+{
+	"nama_project": "SPMB Online Kabupaten Batu Bara",
+	"deskripsi_singkat": "Aplikasi web Seleksi Penerimaan Murid Baru (SPMB) Kabupaten Batu Bara untuk mengelola informasi, pendaftaran, seleksi, verifikasi, pengumuman, dan daftar ulang calon murid secara online.",
+	"start_at": "2025-06-02",
+	"end_at": "2025-06-03",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"RTK Query",
+		"React Router",
+		"React Hook Form",
+		"Zod",
+		"React Leaflet",
+		"Chart.js",
+		"PDF generation"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"SPMB",
+		"PPDB",
+		"Pendidikan",
+		"Pendaftaran online",
+		"Seleksi murid",
+		"Kabupaten Batu Bara"
+	],
+	"fitur": [
+		"Informasi SPMB, aturan, alur pendaftaran, jadwal, berita, dan lokasi sekolah",
+		"Pendaftaran akun calon murid secara online",
+		"Pengisian biodata, data orang tua atau wali, alamat, pendidikan, sekolah, prestasi, dan dokumen",
+		"Pilihan jenjang SD dan SMP serta jalur zonasi, afirmasi, prestasi, dan perpindahan tugas orang tua",
+		"Pencarian dan pemetaan lokasi sekolah menggunakan peta interaktif",
+		"Informasi daya tampung dan statistik pendaftar",
+		"Seleksi, validasi, dan verifikasi data pendaftar",
+		"Pengumuman hasil seleksi dan pencetakan bukti atau hasil pendaftaran dalam PDF",
+		"Pendaftaran ulang calon murid yang diterima",
+		"Kotak masuk untuk pertanyaan dan layanan bantuan melalui tiket",
+		"Tampilan responsif untuk desktop dan perangkat mobile"
+	]
+}

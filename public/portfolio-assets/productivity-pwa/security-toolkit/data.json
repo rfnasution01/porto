@@ -1,0 +1,43 @@
+{
+	"nama_project": "Keyvora",
+	"deskripsi_singkat": "Toolkit keamanan browser yang mengutamakan privasi untuk membuat password dan passphrase, memeriksa kekuatan password, hashing dan checksum, encoding, UUID, serta inspeksi JWT. Seluruh input sensitif diproses secara lokal di browser secara default.",
+	"start_at": "2026-07-15",
+	"end_at": "2026-08-09",
+	"skills": [
+		"Next.js",
+		"React",
+		"TypeScript",
+		"Tailwind CSS",
+		"Web Crypto API",
+		"Web Workers",
+		"Progressive Web App (PWA)",
+		"Vitest"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"Privacy-first",
+		"Browser Security",
+		"Password Generator",
+		"Hashing",
+		"Checksum",
+		"Base64",
+		"UUID",
+		"JWT",
+		"Offline-capable"
+	],
+	"fitur": [
+		"Secure password generator dengan pengaturan panjang, character set, exclusions, dan minimum character requirements",
+		"Memorable passphrase generator dengan wordlist lokal dan lazy loading",
+		"Password strength estimator dengan estimasi entropy",
+		"SHA-256, SHA-384, dan SHA-512 text hashing",
+		"File checksum lokal menggunakan Web Worker, termasuk progress, cancel, verify, dan export",
+		"Unicode-safe Base64 dan Base64URL encoder/decoder",
+		"URL encoding serta UTF-8 text dan hexadecimal conversion",
+		"UUID v4 dan UUID v7 generator, validator, batch generation, dan export",
+		"JWT header dan payload decoder dengan claim inspection tanpa signature verification",
+		"Copy, paste, clear, download, toast feedback, dan aria-live status",
+		"Light/dark mode dan installable PWA dengan dukungan offline",
+		"Privacy policy, security documentation, SEO landing pages, sitemap, dan structured data"
+	]
+}

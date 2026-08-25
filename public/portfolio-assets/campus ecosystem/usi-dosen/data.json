@@ -1,0 +1,35 @@
+{
+	"nama_project": "Portal Akademik Dosen Universitas Simalungun",
+	"deskripsi_singkat": "Aplikasi web portal akademik untuk membantu dosen Universitas Simalungun mengelola profil, jadwal perkuliahan, penilaian, bimbingan akademik, KRS, serta informasi akademik secara terintegrasi.",
+	"start_at": "2024-07-27",
+	"end_at": "2026-06-24",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Redux Toolkit",
+		"React Router",
+		"Tailwind CSS",
+		"React Hook Form",
+		"Zod"
+	],
+	"associated": "CV Indosistem",
+	"media": ["public/logo.png"],
+	"tags": [
+		"Web Application",
+		"Academic Information System",
+		"Education Technology",
+		"University Portal"
+	],
+	"fitur": [
+		"Autentikasi dan pengelolaan akun dosen",
+		"Pengelolaan profil dan biodata dosen",
+		"Jadwal perkuliahan dan detail kelas",
+		"Input serta pengelolaan nilai mahasiswa",
+		"Bimbingan akademik, konsultasi, dan pengajuan KRS",
+		"Kalender akademik dan jadwal minggu ini",
+		"Informasi institusi, fakultas, program studi, dosen, dan pimpinan",
+		"Pengumuman dan dokumen akademik",
+		"Pencetakan laporan akademik"
+	]
+}

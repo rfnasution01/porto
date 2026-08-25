@@ -1,0 +1,37 @@
+{
+	"nama_project": "Portal BUMDes",
+	"deskripsi_singkat": "Aplikasi administrasi dan dashboard manajemen BUMDes berbasis web untuk memantau usaha, mengelola produk, pengaturan usaha, serta kode perkiraan.",
+	"start_at": "2025-04-19",
+	"end_at": "2026-07-08",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit Query",
+		"React Router",
+		"Chart.js",
+		"React Hook Form",
+		"Zod"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"BUMDes",
+		"Digital Desa",
+		"Dashboard",
+		"Administrasi",
+		"Manajemen Produk",
+		"Web Application"
+	],
+	"fitur": [
+		"Dashboard ringkasan usaha dengan kartu statistik dan grafik",
+		"Navigasi berbasis menu dan route",
+		"Manajemen profil toko dan informasi organisasi",
+		"Manajemen rekening usaha dan informasi pengiriman",
+		"Manajemen produk serta detail, tambah, edit, dan recovery produk",
+		"Manajemen kode perkiraan dan tipe akun",
+		"Autentikasi login, logout, dan lupa password",
+		"Mode dummy development untuk preview dashboard tanpa API autentikasi"
+	]
+}

@@ -1,0 +1,35 @@
+{
+	"nama_project": "Nasution PDF",
+	"deskripsi_singkat": "Aplikasi pembaca PDF Android yang privat, offline, bebas iklan, dan memproses dokumen sepenuhnya secara lokal.",
+	"start_at": "2026-08-12",
+	"end_at": "2026-08-25",
+	"skills": [
+		"Kotlin",
+		"Android",
+		"Jetpack Compose",
+		"Material 3",
+		"PDFBox Android",
+		"Google Play Release"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Android App",
+		"PDF Reader",
+		"Offline",
+		"Privacy",
+		"Ad-free",
+		"Productivity"
+	],
+	"fitur": [
+		"Membuka PDF dari File Manager, WhatsApp, browser, dan Android share sheet",
+		"Gulir halaman vertikal, pinch zoom, dan pan",
+		"Pencarian teks dengan jumlah hasil dan highlight",
+		"Navigasi melalui thumbnail halaman",
+		"Membuka PDF yang dilindungi kata sandi",
+		"Melanjutkan membaca dari halaman terakhir",
+		"Dukungan mode gelap dan rotasi layar",
+		"Antarmuka Bahasa Indonesia dan Inggris",
+		"Pemrosesan dokumen lokal tanpa Internet, iklan, analytics, atau tracking"
+	]
+}

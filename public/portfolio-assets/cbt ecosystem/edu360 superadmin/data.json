@@ -1,0 +1,49 @@
+{
+	"nama_project": "Admin Edu360 Online",
+	"deskripsi_singkat": "Platform administrasi dan manajemen pembelajaran Edu360 Online untuk mengelola institusi, pengguna, peserta didik, program belajar, materi, ujian, serta pelaporan secara terintegrasi.",
+	"start_at": "2025-08-22",
+	"end_at": "2026-05-13",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"TanStack React Query",
+		"Axios",
+		"React Hook Form",
+		"Zod",
+		"Radix UI",
+		"CKEditor",
+		"Tiptap",
+		"Recharts",
+		"PDFMake",
+		"XLSX"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"admin edu360 online",
+		"learning management system",
+		"manajemen pembelajaran",
+		"ujian online",
+		"CBT",
+		"CPNS",
+		"UTBK",
+		"React TypeScript"
+	],
+	"fitur": [
+		"Login, autentikasi, profil pengguna, dan reset password",
+		"Dashboard administrasi dan pengelolaan modul aplikasi",
+		"Manajemen identitas institusi, organisasi, pengguna, level pengguna, serta hak akses menu",
+		"Pengelolaan mentor, peserta didik, kelas, perguruan tinggi, program studi, dan referensi wilayah",
+		"Pengelolaan program belajar, kurikulum, rumpun ilmu, kategori konten, dan mata pelajaran",
+		"Manajemen konten publik seperti banner, FAQ, testimoni, partner, mentor terbaik, dan event",
+		"Content management untuk kursus, modul, materi pembelajaran, tugas, dan bank soal",
+		"Computer Based Test untuk membuat topik ujian, kategori soal pilihan ganda dan benar-salah",
+		"Pengelolaan organisasi dan peserta ujian, pengerjaan ujian, penilaian, ranking, serta hasil ujian",
+		"Laporan hasil ujian, review jawaban, profil peserta, rekap nilai, dan pencetakan laporan",
+		"Dashboard serta administrasi khusus program CPNS dan UTBK",
+		"Import dan export data Excel, unggah media, editor konten, notifikasi, dan pencetakan dokumen PDF"
+	]
+}

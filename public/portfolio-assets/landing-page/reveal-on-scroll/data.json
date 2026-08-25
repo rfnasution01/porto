@@ -1,0 +1,32 @@
+{
+	"nama_project": "Reveal on Scroll",
+	"deskripsi_singkat": "Landing page portofolio interaktif dengan animasi reveal saat pengguna menggulir halaman.",
+	"start_at": "2026-06-13",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Framer Motion",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Frontend",
+		"Web Animation",
+		"Scroll Reveal",
+		"Responsive"
+	],
+	"fitur": [
+		"Animasi reveal berbasis scroll dengan Framer Motion",
+		"Progress bar yang menunjukkan posisi scroll halaman",
+		"Navigasi dengan active section berdasarkan posisi scroll",
+		"Section portofolio, keahlian, pengalaman, testimonial, dan kontak",
+		"Form kontak yang terintegrasi dengan mailto",
+		"Dukungan prefers-reduced-motion untuk aksesibilitas",
+		"Tampilan responsif untuk desktop dan perangkat mobile"
+	]
+}

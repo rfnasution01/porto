@@ -1,0 +1,31 @@
+{
+	"nama_project": "Website LSP USM Indonesia",
+	"deskripsi_singkat": "Website resmi Lembaga Sertifikasi Profesi Universitas Sari Mutiara Indonesia untuk menyediakan informasi sertifikasi, skema uji kompetensi, berita, dan pendaftaran sertifikasi secara online.",
+	"start_at": "2024-12-11",
+	"end_at": "2024-12-13",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"React Router"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"Website",
+		"Lembaga Sertifikasi Profesi",
+		"Sertifikasi Kompetensi",
+		"Pendidikan",
+		"React"
+	],
+	"fitur": [
+		"Beranda informatif dengan profil LSP USM Indonesia",
+		"Informasi dan detail skema sertifikasi",
+		"Pendaftaran serta akses masuk peserta",
+		"Berita dan detail berita",
+		"Profil lembaga, visi misi, kebijakan mutu, dan struktur organisasi",
+		"Halaman kontak dan informasi layanan"
+	]
+}

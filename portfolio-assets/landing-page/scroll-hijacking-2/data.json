@@ -1,0 +1,33 @@
+{
+	"nama_project": "XENON.LAB — Cinematic Portfolio Landing Page",
+	"deskripsi_singkat": "Website portofolio digital interaktif dengan desain sinematik, navigasi scroll hijacking, dan transisi halaman yang imersif untuk menampilkan karya serta keahlian studio.",
+	"start_at": "2026-06-16",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"GSAP",
+		"Lenis",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Landing Page",
+		"Creative Development",
+		"Scroll Hijacking",
+		"Web Animation",
+		"Frontend"
+	],
+	"fitur": [
+		"Navigasi berbasis scroll, keyboard, touch, dan indikator section",
+		"Transisi antar-section menggunakan GSAP",
+		"Smooth scrolling dengan Lenis",
+		"Layout responsif untuk desktop dan mobile",
+		"Preloader serta opsi mengurangi animasi",
+		"Section hero, about, studi kasus project, skills, testimonial, dan contact"
+	]
+}

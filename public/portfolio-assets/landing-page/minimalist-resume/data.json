@@ -1,0 +1,24 @@
+{
+	"nama_project": "Minimalist Resume",
+	"deskripsi_singkat": "Website resume dan portofolio pribadi dengan tampilan minimalis, responsif, serta dukungan cetak ke PDF.",
+	"start_at": "2026-04-11",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Responsive Web Design",
+		"Print CSS"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": ["Portfolio", "Resume", "React", "TypeScript", "Vite"],
+	"fitur": [
+		"Tampilan resume minimalis dan responsif untuk desktop maupun mobile",
+		"Navigasi sticky dengan tautan ke setiap bagian resume",
+		"Bagian profil, ringkasan, pengalaman, pendidikan, keahlian, proyek, dan sertifikasi",
+		"Tombol untuk mencetak atau mengunduh resume dalam format PDF",
+		"Optimasi tampilan khusus saat resume dicetak"
+	]
+}

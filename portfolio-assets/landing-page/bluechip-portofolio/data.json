@@ -1,0 +1,32 @@
+{
+	"nama_project": "Bluechip Executive Portfolio",
+	"deskripsi_singkat": "Website portofolio eksekutif premium untuk menampilkan pengalaman kepemimpinan, keahlian strategis, engagement terpilih, thought leadership, kredensial profesional, dan kanal konsultasi rahasia.",
+	"start_at": "2026-04-09",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"React Router",
+		"Tailwind CSS",
+		"Vite",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio Website",
+		"Executive Portfolio",
+		"Corporate Advisory",
+		"Responsive Design"
+	],
+	"fitur": [
+		"Hero section dengan profil eksekutif dan CTA konsultasi",
+		"Capability matrix untuk menampilkan area keahlian",
+		"Daftar selected engagements beserta outcome proyek",
+		"Section insights dan thought leadership",
+		"Professional credentials untuk pendidikan, sertifikasi, dan posisi board",
+		"Download profile PDF",
+		"Form kontak yang terintegrasi dengan email",
+		"Animasi reveal saat section masuk ke viewport"
+	]
+}

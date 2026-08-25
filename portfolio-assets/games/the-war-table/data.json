@@ -1,0 +1,41 @@
+{
+	"nama_project": "The War Table",
+	"deskripsi_singkat": "Game strategi real-time taktis untuk web, PWA, dan Android. Pemain mengerahkan pasukan, merebut wilayah, dan mengalahkan faksi AI dalam campaign single-player.",
+	"start_at": "2026-08-11",
+	"end_at": "2026-08-12",
+	"skills": [
+		"TypeScript",
+		"Phaser 3",
+		"Vite",
+		"Progressive Web App (PWA)",
+		"Capacitor",
+		"Vitest",
+		"Playwright",
+		"Game AI dan simulasi real-time"
+	],
+	"tags": [
+		"Game Strategy",
+		"Real-Time Strategy",
+		"Tactical Game",
+		"Web Game",
+		"PWA",
+		"Android",
+		"Offline-First",
+		"Accessibility"
+	],
+	"fitur": [
+		"Campaign single-player dengan 15 level dalam 3 chapter",
+		"Empat tingkat kesulitan: Easy, Medium, Hard, dan Nightmare",
+		"Empat kepribadian AI: Balanced, Aggressive, Defensive, dan Expander",
+		"Gameplay real-time dengan pengiriman pasukan, collision, dan perebutan wilayah",
+		"Kontrol tap/click dan drag untuk desktop maupun mobile",
+		"Sistem bintang, rekor waktu, dan progres lokal",
+		"Dukungan Bahasa Indonesia dan Inggris",
+		"Mode offline melalui PWA setelah kunjungan pertama",
+		"Audio dan visual prosedural tanpa aset eksternal",
+		"Pengaturan aksesibilitas, reduced motion, screen shake, dan palet ramah buta warna",
+		"Tanpa iklan, akun wajib, tracking, atau pay-to-win"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png", "media/3.png"]
+}

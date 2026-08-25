@@ -1,0 +1,31 @@
+{
+	"nama_project": "Scroll-driven Timeline Animation",
+	"deskripsi_singkat": "Landing page portofolio interaktif yang menampilkan perjalanan karier dalam timeline vertikal dengan animasi berbasis scroll.",
+	"start_at": "2026-06-13",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"GSAP",
+		"ScrollTrigger"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Landing Page",
+		"Timeline",
+		"Scroll Animation",
+		"Interactive UI"
+	],
+	"fitur": [
+		"Timeline perjalanan karier dengan layout responsif",
+		"Animasi progres timeline dan kartu konten berbasis scroll",
+		"Efek parallax pada media timeline",
+		"Counter statistik dengan animasi",
+		"Dukungan prefers-reduced-motion dan navigasi keyboard",
+		"Section status terkini dan kontak melalui email"
+	]
+}

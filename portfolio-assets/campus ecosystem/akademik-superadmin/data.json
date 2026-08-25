@@ -1,0 +1,44 @@
+{
+	"nama_project": "Sistem Informasi Akademik",
+	"deskripsi_singkat": "Platform manajemen akademik perguruan tinggi untuk mengelola data institusi, mahasiswa, dosen, kurikulum, perkuliahan, alumni, keuangan, dan pelaporan secara terintegrasi.",
+	"start_at": "2025-07-15",
+	"end_at": "2025-10-21",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"TanStack React Query",
+		"Axios",
+		"React Hook Form",
+		"Zod",
+		"Radix UI",
+		"Framer Motion",
+		"Recharts",
+		"PDFMake",
+		"XLSX"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"sistem informasi akademik",
+		"manajemen perguruan tinggi",
+		"administrasi akademik",
+		"pendidikan tinggi",
+		"React TypeScript"
+	],
+	"fitur": [
+		"Login, autentikasi, verifikasi OTP, dan reset password",
+		"Dashboard akademik dan pemilihan perguruan tinggi atau program studi",
+		"Manajemen identitas, profil, pengguna, level akses, dan hak akses",
+		"Pengelolaan data perguruan tinggi, fakultas, program studi, dan satuan kerja",
+		"Pengelolaan mahasiswa, dosen, alumni, periode wisuda, dan serah terima ijazah",
+		"Pengelolaan kurikulum, mata kuliah, kelas, tahun akademik, dan skala nilai",
+		"Manajemen keuangan, tarif penerimaan, tagihan mahasiswa, diskon, dan cicilan",
+		"SPADA dan pengelolaan pembelajaran daring",
+		"Kuisioner, laporan statistik wilayah, serta laporan akademik",
+		"Import dan export data Excel serta pencetakan dokumen PDF",
+		"Pengaturan website, referensi umum, akademik, kepegawaian, wilayah, dan panduan"
+	]
+}

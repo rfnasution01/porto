@@ -1,0 +1,44 @@
+{
+	"nama_project": "Pixora Image Editor",
+	"deskripsi_singkat": "Editor gambar berbasis browser yang memproses gambar secara lokal untuk crop, resize, memberi filter, menambahkan teks atau watermark, dan mengekspor gambar tanpa mengunggah file ke server.",
+	"start_at": "2026-07-15",
+	"end_at": "2026-08-09",
+	"skills": [
+		"Next.js App Router",
+		"React 19",
+		"TypeScript",
+		"Tailwind CSS",
+		"Canvas API",
+		"react-easy-crop",
+		"Web Worker",
+		"JSZip",
+		"Progressive Web App (PWA)"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png", "media/2.png", "media/3.png"],
+	"tags": [
+		"Image Editor",
+		"Image Converter",
+		"Crop Image",
+		"Resize Image",
+		"Photo Editing",
+		"Batch Processing",
+		"Privacy-first",
+		"Local-first",
+		"PWA"
+	],
+	"fitur": [
+		"Upload banyak gambar sekaligus melalui file picker, drag and drop, atau clipboard paste.",
+		"Crop gambar dengan kontrol drag, zoom, rotasi, flip horizontal, dan flip vertikal.",
+		"Preset aspect ratio Original, Free, 1:1, 4:5, 3:2, 16:9, dan 9:16.",
+		"Resize berdasarkan ukuran asli, persentase, batas lebar, batas tinggi, atau dimensi custom.",
+		"Kontrol brightness, contrast, saturation, grayscale, dan blur dengan preset Normal, Warm, Cool, B&W, dan Vintage.",
+		"Menambahkan teks overlay dan watermark pada gambar.",
+		"Undo dan redo hingga 50 perubahan pengeditan.",
+		"Ekspor ke PNG, JPG, WebP, dan AVIF jika didukung browser dengan pengaturan kualitas.",
+		"Batch processing untuk memproses beberapa gambar sekaligus dan mengunduh hasilnya dalam ZIP.",
+		"Pemrosesan lokal menggunakan Canvas API sehingga file tetap berada di perangkat pengguna.",
+		"Responsive UI dan installable PWA dengan dukungan offline setelah kunjungan pertama.",
+		"Landing page SEO, sitemap, robots metadata, dan privacy policy."
+	]
+}

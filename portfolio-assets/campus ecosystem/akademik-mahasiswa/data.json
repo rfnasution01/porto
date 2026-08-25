@@ -1,0 +1,37 @@
+{
+	"nama_project": "Portal Akademik Mahasiswa Universitas Sari Mutiara Indonesia",
+	"deskripsi_singkat": "Portal akademik online untuk membantu mahasiswa Universitas Sari Mutiara Indonesia mengakses informasi perkuliahan, mengelola rencana studi, memantau hasil akademik, dan melakukan administrasi pembayaran secara terintegrasi.",
+	"start_at": "2025-08-27",
+	"end_at": "2025-10-21",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"React Query",
+		"React Hook Form",
+		"Zod",
+		"Axios"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portal Akademik",
+		"Sistem Informasi Akademik",
+		"Pendidikan",
+		"Universitas Sari Mutiara Indonesia"
+	],
+	"fitur": [
+		"Autentikasi mahasiswa dengan NPM dan kata sandi",
+		"Dashboard informasi akademik mahasiswa",
+		"Pengisian dan pengelolaan KRS",
+		"Bimbingan akademik dan konsultasi mahasiswa",
+		"Jadwal perkuliahan dan kalender akademik",
+		"KHS, transkrip nilai sementara, dan cetak transkrip",
+		"Informasi serta pembayaran biaya kuliah",
+		"Profil dan data akademik mahasiswa",
+		"Sinkronisasi profil dan integrasi SPADA",
+		"Fitur lupa dan ganti kata sandi"
+	]
+}

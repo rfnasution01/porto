@@ -1,0 +1,40 @@
+{
+	"nama_project": "Portal Pemesanan Digital Desa",
+	"deskripsi_singkat": "Portal layanan pelanggan AVNET ID untuk mengelola dashboard, profil perusahaan, produk, pesanan, tagihan, tiket bantuan, notifikasi, dan informasi akun.",
+	"start_at": "2024-08-13",
+	"end_at": "2025-04-15",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Redux Toolkit",
+		"RTK Query",
+		"React Router",
+		"Tailwind CSS",
+		"React Hook Form",
+		"Zod"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"Customer Portal",
+		"Dashboard",
+		"E-Commerce",
+		"Order Management",
+		"Billing",
+		"Support Ticket"
+	],
+	"fitur": [
+		"Dashboard pelanggan",
+		"Manajemen profil perusahaan dan kontak",
+		"Katalog produk dan detail layanan",
+		"Checkout dan manajemen pesanan",
+		"Manajemen tagihan dan konfirmasi pembayaran",
+		"Tiket bantuan dan percakapan",
+		"Notifikasi tiket, tagihan, berita, dan event",
+		"Pengajuan domain",
+		"Cetak invoice, kwitansi, surat pesanan, dan dokumen transaksi",
+		"Login, pendaftaran akun, dan ganti password",
+		"Data dummy untuk kebutuhan pengembangan tanpa token"
+	]
+}

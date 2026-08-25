@@ -1,0 +1,44 @@
+{
+	"nama_project": "Nasution Scanner: Scan PDF",
+	"deskripsi_singkat": "Aplikasi pemindai dokumen dan PDF native Android yang cepat, privat, dan memproses seluruh dokumen langsung di perangkat tanpa cloud.",
+	"start_at": "2026-08-23",
+	"end_at": "2026-08-25",
+	"skills": [
+		"Kotlin",
+		"Android Native",
+		"Jetpack Compose",
+		"Material 3",
+		"CameraX",
+		"OpenCV",
+		"ML Kit On-device OCR",
+		"Room Database",
+		"Android Biometric API",
+		"PDF generation dan file sharing"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Android",
+		"Kotlin",
+		"Document Scanner",
+		"PDF Scanner",
+		"OCR",
+		"CameraX",
+		"OpenCV",
+		"Offline-First",
+		"Privacy-First"
+	],
+	"fitur": [
+		"Pemindaian dokumen dan kuitansi dengan kamera",
+		"Deteksi tepi dokumen secara real-time dan panduan empat sudut",
+		"Auto crop, crop manual, dan perspective correction",
+		"Filter Original, Grayscale, Black & White, dan Document Enhance",
+		"Pemindaian multi-halaman dengan pengurutan dan penghapusan halaman",
+		"Ekspor JPG ke PDF dengan nama file kustom dan pilihan kompresi",
+		"Nomor halaman, watermark, tanda tangan digital, dan penggabungan PDF",
+		"OCR teks on-device untuk melihat, mengedit, mencari, menyalin, dan membagikan teks",
+		"Preview, rename, favorit, hapus, dan share PDF ke aplikasi lain",
+		"App Lock menggunakan biometrik serta backup dan restore lokal",
+		"Pemrosesan offline tanpa akun, upload dokumen, iklan, atau cloud processing"
+	]
+}

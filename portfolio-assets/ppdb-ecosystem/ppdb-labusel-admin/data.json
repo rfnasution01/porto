@@ -1,0 +1,45 @@
+{
+	"nama_project": "Admin SPMB Kabupaten Labuhanbatu Selatan",
+	"deskripsi_singkat": "Aplikasi administrasi Seleksi Penerimaan Murid Baru (SPMB) Kabupaten Labuhanbatu Selatan untuk mengelola pendaftar, verifikasi data dan berkas, daya tampung, hasil seleksi, serta daftar ulang secara terintegrasi.",
+	"start_at": "2025-05-30",
+	"end_at": "2025-06-19",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"Redux Toolkit",
+		"RTK Query",
+		"React Router",
+		"React Hook Form",
+		"Zod",
+		"Chart.js",
+		"PDF generation",
+		"Excel export",
+		"Tiptap"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"SPMB Online",
+		"Penerimaan Murid Baru",
+		"Dinas Pendidikan",
+		"Verifikasi pendaftar",
+		"Sistem Informasi Pendidikan",
+		"Kabupaten Labuhanbatu Selatan"
+	],
+	"fitur": [
+		"Dashboard statistik pendaftar, verifikasi, tiket, gelombang, dan daya tampung",
+		"Manajemen profil sekolah dan daya tampung",
+		"Pengelolaan serta pencarian data pendaftar",
+		"Verifikasi biodata, pilihan sekolah, dokumen, dan prestasi siswa",
+		"Pengelolaan pendaftar yang ditolak oleh sekolah atau dinas",
+		"Pengelolaan hasil SPMB dan pengumuman kelulusan",
+		"Daftar ulang peserta didik",
+		"Manajemen data operator dan perubahan password",
+		"Layanan pertanyaan atau tiket antara siswa dan sekolah",
+		"Cetak dan ekspor bukti pendaftaran, hasil, serta data verifikasi",
+		"Pemulihan password dengan kode verifikasi",
+		"Tampilan responsif untuk desktop dan perangkat mobile"
+	]
+}

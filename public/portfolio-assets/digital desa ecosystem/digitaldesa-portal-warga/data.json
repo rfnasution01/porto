@@ -1,0 +1,42 @@
+{
+	"nama_project": "Portal Warga Digital Desa",
+	"deskripsi_singkat": "Aplikasi web portal warga untuk mengakses layanan digital desa, informasi desa, persuratan, pengaduan, donasi, blog desa, dan FAQ secara terintegrasi.",
+	"start_at": "2025-10-18",
+	"end_at": "2026-06-15",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Tailwind CSS",
+		"React Router",
+		"TanStack React Query",
+		"Axios",
+		"React Hook Form",
+		"Zod",
+		"PDFMake",
+		"Framer Motion"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png", "media/2.png"],
+	"tags": [
+		"Portal Warga",
+		"Digital Desa",
+		"Layanan Publik",
+		"Administrasi Desa",
+		"Persuratan",
+		"React TypeScript"
+	],
+	"fitur": [
+		"Dashboard beranda warga",
+		"Informasi profil desa, APBDes, dan pegawai desa",
+		"Pengajuan dan pemantauan layanan persuratan desa",
+		"Pembuatan serta pencetakan surat dalam format PDF",
+		"Layanan buku tamu dan kuesioner",
+		"Layanan donasi dan riwayat donasi",
+		"Blog dan berita desa",
+		"FAQ serta pengajuan pertanyaan warga",
+		"Profil warga dan perubahan password",
+		"Notifikasi aktivitas layanan",
+		"Verifikasi data warga"
+	]
+}

@@ -1,0 +1,30 @@
+{
+	"nama_project": "Repository Universitas Simalungun",
+	"deskripsi_singkat": "Aplikasi repositori digital Universitas Simalungun untuk mengumpulkan, melestarikan, dan mendistribusikan karya ilmiah serta materi digital secara terstruktur.",
+	"start_at": "2024-09-30",
+	"end_at": "2025-04-08",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"Redux Toolkit",
+		"React Router",
+		"Tailwind CSS"
+	],
+	"associated": "CV Indosistem",
+	"media": ["media/1.png"],
+	"tags": [
+		"Web Application",
+		"Digital Repository",
+		"Education",
+		"Information System"
+	],
+	"fitur": [
+		"Menampilkan repository terbaru dan daftar seluruh repository",
+		"Pencarian serta filter berdasarkan program studi, kategori, tahun, divisi, author, dan subject",
+		"Browse repository berdasarkan year, subject, division, dan author",
+		"Halaman detail repository dengan abstrak, keyword, metadata, dan informasi penulis",
+		"Preview serta unduh berkas repository dalam format PDF",
+		"Autentikasi login dan registrasi pengguna"
+	]
+}

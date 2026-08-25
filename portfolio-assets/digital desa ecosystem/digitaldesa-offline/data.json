@@ -1,0 +1,45 @@
+{
+	"nama_project": "Digital Desa Offline",
+	"deskripsi_singkat": "Sistem Informasi Manajemen Dokumen Pelayanan Administrasi Desa Offline yang memungkinkan perangkat desa mengelola layanan, data referensi, arsip, dan sinkronisasi secara offline-first.",
+	"start_at": "2026-05-27",
+	"end_at": "2026-08-12",
+	"skills": [
+		"TypeScript",
+		"React",
+		"Electron",
+		"Vite",
+		"SQLite",
+		"Tailwind CSS",
+		"React Router",
+		"TanStack Query",
+		"Node.js"
+	],
+	"associated": "CV Indosistem",
+	"media": [
+		"media/1.png",
+		"media/2.png",
+		"media/3.png",
+		"media/4.png",
+		"media/5.png"
+	],
+	"tags": [
+		"digital desa",
+		"administrasi desa",
+		"offline-first",
+		"manajemen dokumen",
+		"sinkronisasi data",
+		"electron desktop app"
+	],
+	"fitur": [
+		"Dashboard dan pusat notifikasi",
+		"Pengelolaan surat dan dokumen administrasi desa",
+		"Perjalanan dinas dan anggaran perjalanan dinas",
+		"Acara, berita acara, buku tamu, dan e-kwitansi",
+		"Kuisioner buku tamu",
+		"Arsip dokumen dan monitoring kalender agenda",
+		"Antrian, riwayat, serta import dan export sinkronisasi data",
+		"Data referensi organisasi, kependudukan, wilayah, posyandu, template, dan utilitas",
+		"Profil desa, profil pengguna, status sistem, backup, dan restore data",
+		"Penyimpanan lokal SQLite dengan dukungan draft offline dan sinkronisasi saat online"
+	]
+}

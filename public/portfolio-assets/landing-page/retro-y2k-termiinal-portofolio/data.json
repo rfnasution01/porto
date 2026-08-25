@@ -1,0 +1,32 @@
+{
+	"nama_project": "Retro Y2K Terminal Portfolio",
+	"deskripsi_singkat": "Website portofolio interaktif bertema terminal CRT retro yang menampilkan profil, keahlian, proyek, infrastruktur, dan kontak dalam pengalaman antarmuka bergaya BIOS/Y2K.",
+	"start_at": "2026-04-11",
+	"end_at": "2026-06-16",
+	"skills": [
+		"React",
+		"TypeScript",
+		"Vite",
+		"React Router",
+		"Tailwind CSS",
+		"Framer Motion",
+		"Responsive Web Design"
+	],
+	"associated": "Nasution Studio",
+	"media": ["media/1.png"],
+	"tags": [
+		"Portfolio",
+		"Retro Y2K",
+		"CRT Terminal",
+		"Interactive UI",
+		"Frontend"
+	],
+	"fitur": [
+		"Tampilan terminal dengan efek CRT, scanline, glow, dan noise overlay",
+		"Navigasi berbasis perintah terminal seperti help, whoami, projects, skills, dan contact",
+		"Daftar proyek interaktif dengan modal detail dan tautan repository",
+		"Konami Code untuk mengaktifkan Matrix mode",
+		"Desain responsif untuk perangkat desktop dan mobile",
+		"Section profil, keahlian, infrastructure tree, kontak, dan resume"
+	]
+}
