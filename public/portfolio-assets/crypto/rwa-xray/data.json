@@ -1,0 +1,33 @@
+{
+  "nama_project": "RWA X-Ray",
+  "deskripsi_singkat": "Platform analisis aset Real-World Assets (RWA) yang ditokenisasi untuk memahami aktivitas pasar, konsentrasi, dan estimasi kapasitas keluar berbasis volume.",
+  "start_at": "2026-09-01",
+  "end_at": "2026-09-21",
+  "skills": [
+    "Next.js",
+    "TypeScript",
+    "React",
+    "Tailwind CSS",
+    "PostgreSQL",
+    "Drizzle ORM",
+    "CoinMarketCap API",
+    "Vitest",
+    "Playwright"
+  ],
+  "associated": "Independent / Build with CMC: API Hackathon 2026",
+  "tags": [
+    "FinTech",
+    "Real World Assets",
+    "Market Intelligence",
+    "CoinMarketCap API",
+    "Data Analysis"
+  ],
+  "fitur": [
+    "RWA Explorer untuk mencari dan menyaring aset tokenisasi",
+    "Exit Capacity Simulator berbasis ukuran posisi dan partisipasi volume",
+    "Analisis konsentrasi market, exchange, token, dan issuer",
+    "Market Capacity Health Score dengan metodologi transparan",
+    "Compare Mode untuk membandingkan beberapa aset",
+    "Evidence Panel untuk menelusuri sumber dan waktu pembaruan data"
+  ]
+}
