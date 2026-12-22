@@ -1,0 +1,36 @@
+{
+  "nama_project": "Lifeboat",
+  "deskripsi_singkat": "Pemulihan cadangan tahan kuantum untuk aset tokenisasi di Stellar: kunci cadangan, persetujuan issuer, dan masa tunggu mengembalikan aset saat wallet hilang atau dicuri.",
+  "start_at": "2026-12-17",
+  "end_at": "2026-12-19",
+  "skills": [
+    "Stellar",
+    "Soroban",
+    "Rust",
+    "ML-DSA-65 (Post-Quantum Cryptography)",
+    "React",
+    "TypeScript",
+    "Vite",
+    "Stellar SDK",
+    "Freighter Wallet"
+  ],
+  "associated": "Independent / DoraHacks Hackathon",
+  "tags": [
+    "Web3",
+    "Stellar",
+    "Smart Contract",
+    "Post-Quantum",
+    "Real World Assets",
+    "Wallet Recovery",
+    "Hackathon"
+  ],
+  "fitur": [
+    "File kunci cadangan terenkripsi dengan passphrase, dibuat di browser",
+    "Permintaan pemulihan dengan persetujuan issuer dan masa tunggu",
+    "Tombol Not me agar pemilik asli dapat menghentikan permintaan orang lain",
+    "Kunci cadangan diverifikasi on-chain dengan tanda tangan ML-DSA-65 tahan kuantum",
+    "Mode darurat Q-Day: bekukan saldo dan pulihkan ke wallet tahan kuantum",
+    "Otoritas issuer dipegang oleh smart account tahan kuantum",
+    "Demo terpandu dua menit dengan transaksi Stellar Testnet sungguhan"
+  ]
+}

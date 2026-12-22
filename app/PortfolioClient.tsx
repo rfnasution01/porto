@@ -24,6 +24,7 @@ const ecosystemNames: Record<string, string> = {
   'digital desa ecosystem': 'Digital Village',
   'fintech': 'Fintech',
   'games': 'Interactive',
+  'gis-mapping': 'GIS & Mapping',
   'government ecosystem': 'GovTech',
   'health-ecosystem': 'HealthTech',
   'hr': 'HR Tech',

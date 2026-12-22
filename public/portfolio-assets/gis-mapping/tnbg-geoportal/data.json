@@ -1,0 +1,39 @@
+{
+  "nama_project": "TNBG GeoPortal",
+  "deskripsi_singkat": "WebGIS untuk Taman Nasional Batang Gadis, Sumatera Utara: zonasi kawasan, jalur pendakian dan patroli, sebaran flora-fauna dilindungi, serta pelaporan insiden lapangan dengan validasi zona otomatis.",
+  "start_at": "2026-12-22",
+  "end_at": "2026-12-22",
+  "skills": [
+    "Next.js",
+    "React",
+    "TypeScript",
+    "Tailwind CSS",
+    "Leaflet",
+    "React Leaflet",
+    "Turf.js",
+    "Supabase",
+    "PostGIS",
+    "OpenStreetMap",
+    "Open-Meteo API"
+  ],
+  "associated": "Freelance",
+  "tags": [
+    "WebGIS",
+    "GIS & Mapping",
+    "Conservation",
+    "National Park",
+    "Biodiversity",
+    "Geospatial Analysis"
+  ],
+  "fitur": [
+    "Peta layar penuh dengan citra satelit, topografi, dan relief, plus batas kawasan dari OpenStreetMap",
+    "Layer zonasi inti, rimba, dan pemanfaatan, jalur pendakian dan patroli, pos resort, desa, dan jalan",
+    "Rail kategori untuk menelusuri zona, jalur, spesies, pos, insiden, dan desa lalu terbang ke lokasinya",
+    "Detail spesies dengan foto berlisensi, status IUCN, dan status perlindungan",
+    "Statistik yang mengikuti area peta: luas zona, temuan flora-fauna, insiden per urgensi, dan jalur buka/tutup",
+    "Pencarian lintas layer untuk desa, spesies, jalur, pos, dan zona",
+    "Ukur jarak dan estimasi waktu tempuh (aturan Naismith) dengan profil elevasi",
+    "Formulir lapor insiden dengan deteksi zona otomatis, ketinggian, dan unggah foto",
+    "Prakiraan cuaca untuk Sopotinjak, Sibanggor Julu, dan puncak Sorik Marapi"
+  ]
+}

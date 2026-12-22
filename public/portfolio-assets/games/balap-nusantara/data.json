@@ -1,0 +1,34 @@
+{
+  "nama_project": "Balap Nusantara",
+  "deskripsi_singkat": "Game balap 3D di browser dengan kendaraan tradisional Indonesia (becak, delman, dan karapan sapi), empat lintasan berkarakter, dan lawan AI di desktop maupun HP.",
+  "start_at": "2026-12-21",
+  "end_at": "2026-12-22",
+  "skills": [
+    "Three.js",
+    "WebGL",
+    "JavaScript (ES Modules)",
+    "Web Audio API",
+    "HTML5 Canvas",
+    "CSS3",
+    "Game AI dan simulasi real-time"
+  ],
+  "associated": "Nasution Studio",
+  "tags": [
+    "Racing Game",
+    "Arcade",
+    "3D",
+    "Web Game",
+    "Three.js",
+    "Indonesian Culture"
+  ],
+  "fitur": [
+    "Tiga kendaraan tradisional dengan karakter berbeda: becak, delman, dan karapan sapi",
+    "Empat lintasan unik: Malioboro (aspal), Sawah Ubud Bali (paving), Lautan Pasir Bromo (pasir), dan Arena Karapan Sapi Madura (tanah liat)",
+    "Rintangan khas tiap lintasan: polisi tidur, lubang, genangan, lumpur, batu, serta ayam, bebek, kuda, dan sapi yang menyeberang",
+    "Balapan tiga putaran melawan empat pembalap AI dengan nitro (genjot) yang perlu diisi ulang",
+    "Dunia 3D dengan bayangan dinamis, langit bermatahari, penonton, pedagang keliling, dan landmark daerah",
+    "Musik bernuansa gamelan dan efek suara dengan pengaturan volume terpisah",
+    "Menu jeda, pengaturan audio, grafis, dan efek kamera, serta rekor putaran yang tersimpan di perangkat",
+    "Kontrol keyboard dan layar sentuh dengan tampilan responsif untuk HP"
+  ]
+}
